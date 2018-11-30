@@ -9,4 +9,4 @@ For example, a programmer using these assets for an assessment where the assessm
 
 If you have questions on whether it is appropriate for you to use these assets in your project, please talk to your teacher.
 
-![](https://github.com/AIEStudents/GrayBoxingAssets/blob/master/AIE%20Grayboxing%20Assets/thumbnail.png) [AIE Grayboxing Assets](AIE-Grayboxing-Assets)
+![](https://github.com/AIEStudents/GrayBoxingAssets/blob/master/AIE%20Grayboxing%20Assets/thumbnail.png) [AIE Grayboxing Assets](AIE-Grayboxing-Assets) - ([Download Unity Package](https://github.com/AIEStudents/GrayBoxingAssets/blob/master/AIE%20Grayboxing%20Assets/GrayBoxingAssets.unitypackage))
